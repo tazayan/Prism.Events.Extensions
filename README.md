@@ -10,7 +10,7 @@ Install the latest stable release from [NuGet.org](https://www.nuget.org/package
 
 | Platform | Package | NuGet |
 |---|---|---|
-| Cross-platform (.NET 8, 9, and 10) | [Async.Prism.Events.Extensions](https://www.nuget.org/packages/Async.Prism.Events.Extensions) | [![NuGet version](https://img.shields.io/nuget/v/Async.Prism.Events.Extensions.svg)](https://www.nuget.org/packages/Async.Prism.Events.Extensions) |
+| Cross-platform (.NET 8, 9, 10 and 11) | [Async.Prism.Events.Extensions](https://www.nuget.org/packages/Async.Prism.Events.Extensions) | [![NuGet version](https://img.shields.io/nuget/v/Async.Prism.Events.Extensions.svg)](https://www.nuget.org/packages/Async.Prism.Events.Extensions) |
 
 ### Install
 
@@ -162,7 +162,7 @@ Passing an `async` lambda to Prism's `PubSubEvent<TPayload>.Subscribe(Action<TPa
 
 ## Build
 
-The repository pins its .NET SDK in `global.json`, targets .NET 8, .NET 9, and .NET 10 from `Directory.Build.props`, and manages dependency versions centrally in `Directory.Packages.props`.
+The repository pins its .NET SDK in `global.json`, targets .NET 8, .NET 9, .NET 10 and .NET 11 from `Directory.Build.props`, and manages dependency versions centrally in `Directory.Packages.props`.
 
 ```powershell
 dotnet restore Prism.Events.Extensions.slnx
@@ -174,7 +174,7 @@ $frameworks.Split(';') | ForEach-Object {
 }
 ```
 
-The tests use [xUnit.net v3](https://xunit.net/) on [Microsoft Testing Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro) v2. `global.json` selects the Microsoft Testing Platform runner for `dotnet test`, which requires the .NET 10 SDK. The test project is also an executable, so you can run it directly, for example `dotnet run --project tests/Prism.Events.Extensions -f net10.0 -c Release`.
+The tests use [xUnit.net v3](https://xunit.net/) on [Microsoft Testing Platform](https://learn.microsoft.com/dotnet/core/testing/microsoft-testing-platform-intro) v2. `global.json` selects the Microsoft Testing Platform runner for `dotnet test`, which requires the .NET 11 SDK. The test project is also an executable, so you can run it directly, for example `dotnet run --project tests/Prism.Events.Extensions -f net11.0 -c Release`.
 
 To collect code coverage in Cobertura format:
 

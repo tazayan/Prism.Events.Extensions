@@ -6,6 +6,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="System.Text.Json" />
     <PackageReference Include="xunit.v3" />
     <!-- Pin the latest platform version rather than the minimum that xunit.v3 depends on. -->
     <PackageReference Include="Microsoft.Testing.Platform" />
